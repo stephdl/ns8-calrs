@@ -1,7 +1,14 @@
 {
   "name": "calrs",
   "description": {
-    "en": "Self-hosted scheduling: publish your availability, let people book a slot in your CalDAV calendar"
+    "en": "Self-hosted scheduling: publish your availability, let people book a slot in your CalDAV calendar",
+    "fr": "Prise de rendez-vous auto-hébergée : publiez vos disponibilités, laissez les gens réserver un créneau dans votre agenda CalDAV",
+    "it": "Prenotazione appuntamenti self-hosted: pubblica la tua disponibilità e lascia che gli altri prenotino uno slot nel tuo calendario CalDAV",
+    "de": "Selbst gehostete Terminplanung: Veröffentlichen Sie Ihre Verfügbarkeit und lassen Sie andere einen Termin in Ihrem CalDAV-Kalender buchen",
+    "es": "Agenda de citas autoalojada: publica tu disponibilidad y deja que otros reserven un hueco en tu calendario CalDAV",
+    "pt": "Agendamento auto-alojado: publique a sua disponibilidade e deixe outras pessoas reservar um horário no seu calendário CalDAV",
+    "pt_BR": "Agendamento auto-hospedado: publique sua disponibilidade e deixe outras pessoas reservarem um horário no seu calendário CalDAV",
+    "eu": "Hitzorduen kudeaketa norberaren zerbitzarian: argitaratu zure eskuragarritasuna eta utzi besteei zure CalDAV egutegian tarte bat erreserbatzen"
   },
   "categories": ["collaboration"],
   "authors": [
