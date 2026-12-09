@@ -35,7 +35,7 @@ itself, and the node is `10.0.2.2`.
 | --- | --- | --- |
 | `calrs-app` | `ghcr.io/olivierlambert/calrs` | web app, CalDAV sync, mails |
 
-The image is pinned in `build-images.sh`, `2.0.0` at the time of writing. Renovate follows it.
+The image is pinned in `build-images.sh`. Renovate follows it.
 
 `calrs.service` creates the pod, then `calrs-app.service` runs the container. Before each start,
 `discover-smarthost` writes `state/discovery.env`, then the container reads it with

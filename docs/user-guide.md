@@ -5,7 +5,7 @@ are free and share a booking link. The **guests** have no account: they open the
 slot. Your administrator gives the hosts the address, like `https://calrs.example.org/`, and
 their account.
 
-The menus below come from calrs 2.0. For more, see the
+The menus below come from the calrs documentation. For more, see the
 [calrs documentation](https://github.com/olivierlambert/calrs/tree/main/docs/src).
 
 ```mermaid
