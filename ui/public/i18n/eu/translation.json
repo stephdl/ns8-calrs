@@ -22,7 +22,14 @@
     "calrs_webapp": "calrs web aplikazioa",
     "not_configured": "Konfiguratu gabe",
     "open_webapp": "Ireki calrs",
-    "configure": "Konfiguratu"
+    "configure": "Konfiguratu",
+    "restart_application": "Berrabiarazi aplikazioa",
+    "restart_module_warning": "Ziur {name} berrabiarazi nahi duzula? Zerbitzua une batez ez da erabilgarri egongo.",
+    "go_to_node_details": "Joan nodoaren xehetasunetara",
+    "all_services_running": "Zerbitzu guztiak martxan daude",
+    "search_images": "Bilatu irudiak",
+    "search_volumes": "Bilatu bolumenak",
+    "service_failed": "Huts egin du"
   },
   "settings": {
     "title": "Ezarpenak",
@@ -71,7 +78,8 @@
     "get-name": "Irakurri izena",
     "list-backup-repositories": "Zerrendatu babeskopien biltegiak",
     "list-backups": "Zerrendatu babeskopiak",
-    "list-installed-modules": "Zerrendatu instalatutako moduluak"
+    "list-installed-modules": "Zerrendatu instalatutako moduluak",
+    "restart-module": "Berrabiarazi modulua"
   },
   "error": {
     "error": "Errorea",
