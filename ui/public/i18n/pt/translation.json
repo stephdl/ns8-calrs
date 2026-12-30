@@ -22,7 +22,14 @@
     "calrs_webapp": "Aplicação web calrs",
     "not_configured": "Não configurado",
     "open_webapp": "Abrir calrs",
-    "configure": "Configurar"
+    "configure": "Configurar",
+    "restart_application": "Reiniciar a aplicação",
+    "restart_module_warning": "Tem a certeza de que quer reiniciar {name}? O serviço ficará indisponível durante alguns instantes.",
+    "go_to_node_details": "Ver os detalhes do nó",
+    "all_services_running": "Todos os serviços estão a funcionar",
+    "search_images": "Procurar imagens",
+    "search_volumes": "Procurar volumes",
+    "service_failed": "Falhou"
   },
   "settings": {
     "title": "Definições",
@@ -71,7 +78,8 @@
     "get-name": "Ler o nome",
     "list-backup-repositories": "Listar os repositórios de cópias de segurança",
     "list-backups": "Listar as cópias de segurança",
-    "list-installed-modules": "Listar os módulos instalados"
+    "list-installed-modules": "Listar os módulos instalados",
+    "restart-module": "Reiniciar o módulo"
   },
   "error": {
     "error": "Erro",
