@@ -1,5 +1,6 @@
 {
   "name": "calrs",
+  "upstream_name": "calrs version set automatically",
   "description": {
     "en": "Self-hosted scheduling: publish your availability, let people book a slot in your CalDAV calendar",
     "fr": "Prise de rendez-vous auto-hébergée : publiez vos disponibilités, laissez les gens réserver un créneau dans votre agenda CalDAV",
