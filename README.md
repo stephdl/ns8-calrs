@@ -85,7 +85,6 @@ Add `RUN_UI_TESTS=true` in front to run the UI suite. It needs the Playwright im
 
 ## Translations
 
-The UI is translated in English, French, Italian, German, Spanish, Portuguese, Brazilian
-Portuguese and Basque, in `ui/public/i18n/<lang>/translation.json`. This README and the pages
-of `docs/` are translated in French, Spanish, Italian and German, in `README.<lang>.md` and
-`docs/<lang>/`.
+The UI is translated in English, French, Italian, German, Spanish, Portuguese and Basque, in
+`ui/public/i18n/<lang>/translation.json`. This README and the pages of `docs/` are translated
+in French, Spanish, Italian and German, in `README.<lang>.md` and `docs/<lang>/`.
