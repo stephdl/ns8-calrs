@@ -1,5 +1,7 @@
 # User guide
 
+**English** · [Français](fr/user-guide.md) · [Español](es/user-guide.md) · [Italiano](it/user-guide.md) · [Deutsch](de/user-guide.md)
+
 This guide is for two kinds of people. The **hosts** have a calrs account: they publish when they
 are free and share a booking link. The **guests** have no account: they open the link and book a
 slot. Your administrator gives the hosts the address, like `https://calrs.example.org/`, and
@@ -28,7 +30,7 @@ Open the address and log in with the email and password your administrator gave 
 your dashboard, at `/dashboard`. Its menu links to your event types, bookings, calendar sources,
 shared links, teams and settings.
 
-Open **Profile & Settings** first. Set your name, your user name, your timezone, your language and
+Open **Profile and settings** first. Set your name, your user name, your timezone, your language and
 your default working hours. Your user name is part of your links. You can also turn on two-factor
 login there.
 
@@ -38,7 +40,7 @@ calrs reads your calendar to know when you are busy, and writes each confirmed b
 
 1. Open **Calendar sources**, then **+ Add**.
 2. Pick your provider. calrs fills in the address for the common ones.
-3. Type your calendar user name and password, then **Add source**.
+3. Type your calendar user name and password, then **Add calendar source**.
 
 calrs tests the connection before it saves. The addresses of common servers:
 
@@ -87,7 +89,7 @@ time.
 You need no account.
 
 1. Open the link the host sent you.
-2. Check the timezone. calrs takes the one of your browser, change it in the list if needed.
+2. Check the timezone. calrs takes the one of your browser. Change it in the list if needed.
 3. Pick a day, then a free slot.
 4. Type your name and email, and answer the questions the host asks, if any.
 5. Confirm.
