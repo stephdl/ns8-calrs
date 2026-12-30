@@ -196,14 +196,16 @@ Il volume include `secret.key`, senza il quale le password salvate dei calendari
 possono essere lette.
 
 Un ripristino rimette lo snapshot al posto del database, poi configura di nuovo l'istanza con il
-suo host, il mittente e gli host privati. Dopo un ripristino controllare Let's Encrypt in
-Impostazioni: il ripristino non lo riapplica.
+suo host, il mittente e gli host privati. Una clonazione copia le stesse impostazioni e il
+volume.
 
-Una clonazione copia le impostazioni, Let's Encrypt compreso, e il volume. La clonazione e il
-ripristino non passano alcuna credenziale, e superano il controllo dell'amministratore perché gli
-account esistono già. L'unico caso che si blocca è il ripristino di un backup fatto prima che
-esistesse un qualsiasi account. In tal caso eseguire `configure-module` con `admin_email` e
-`admin_password`.
+Un ripristino e una clonazione disattivano Let's Encrypt, perché il DNS può puntare ancora al
+vecchio nodo. Riattivarlo in Impostazioni quando il nome host punta a quello nuovo.
+
+La clonazione e il ripristino non passano alcuna credenziale, e superano il controllo
+dell'amministratore perché gli account esistono già. L'unico caso che si blocca è il ripristino
+di un backup fatto prima che esistesse un qualsiasi account. In tal caso eseguire
+`configure-module` con `admin_email` e `admin_password`.
 
 ## Aggiornamento
 

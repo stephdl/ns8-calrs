@@ -202,15 +202,17 @@ und das Volume `calrs-data`. Das Volume enthält `secret.key`, ohne den die gesp
 Kalender- und SMTP-Passwörter nicht gelesen werden können.
 
 Eine Wiederherstellung setzt den Snapshot an die Stelle der Datenbank zurück und konfiguriert
-die Instanz dann erneut mit ihrem Host, Absender und ihren privaten Hosts. Prüfen Sie nach
-einer Wiederherstellung Let's Encrypt auf der Seite Einstellungen: Die Wiederherstellung
-übergibt diese Einstellung nicht.
+die Instanz dann erneut mit ihrem Host, Absender und ihren privaten Hosts. Ein Klon kopiert
+dieselben Einstellungen und das Volume.
 
-Ein Klon kopiert die Einstellungen, Let's Encrypt eingeschlossen, und das Volume. Klonen und
-Wiederherstellung übergeben keine Zugangsdaten und bestehen die Administratorprüfung, weil die
-Konten bereits vorhanden sind. Der einzige Fall, der abbricht, ist die Wiederherstellung eines
-Backups, das erstellt wurde, bevor irgendein Konto existierte. Führen Sie dann
-`configure-module` mit `admin_email` und `admin_password` aus.
+Eine Wiederherstellung und ein Klon schalten Let's Encrypt aus, weil das DNS noch auf den alten
+Knoten zeigen kann. Schalten Sie es in den Einstellungen wieder ein, sobald der Hostname auf den
+neuen zeigt.
+
+Klonen und Wiederherstellung übergeben keine Zugangsdaten und bestehen die Administratorprüfung,
+weil die Konten bereits vorhanden sind. Der einzige Fall, der abbricht, ist die
+Wiederherstellung eines Backups, das erstellt wurde, bevor irgendein Konto existierte. Führen
+Sie dann `configure-module` mit `admin_email` und `admin_password` aus.
 
 ## Upgrade
 

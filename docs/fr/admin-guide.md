@@ -196,13 +196,16 @@ La sauvegarde contient un instantané cohérent de la base de données, pris à 
 enregistrés ne peuvent pas être lus.
 
 Une restauration remet l'instantané à la place de la base de données, puis configure à nouveau
-l'instance avec son hôte, son expéditeur et ses serveurs privés. Vérifiez Let's Encrypt dans
-Paramètres après une restauration : la restauration ne le retransmet pas.
+l'instance avec son hôte, son expéditeur et ses serveurs privés. Un clonage copie les mêmes
+paramètres et le volume.
 
-Un clonage copie les paramètres, Let's Encrypt compris, et le volume. Le clonage et la
-restauration ne transmettent aucun identifiant, et passent le contrôle de l'administrateur car les
-comptes sont déjà là. Le seul cas qui bloque est la restauration d'une sauvegarde faite avant
-qu'un compte existe. Exécutez alors `configure-module` avec `admin_email` et `admin_password`.
+Une restauration et un clonage désactivent Let's Encrypt, parce que le DNS peut encore pointer
+vers l'ancien nœud. Réactivez-le dans Paramètres quand le nom d'hôte pointe vers le nouveau.
+
+Le clonage et la restauration ne transmettent aucun identifiant, et passent le contrôle de
+l'administrateur car les comptes sont déjà là. Le seul cas qui bloque est la restauration d'une
+sauvegarde faite avant qu'un compte existe. Exécutez alors `configure-module` avec `admin_email`
+et `admin_password`.
 
 ## Mise à niveau
 

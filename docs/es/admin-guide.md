@@ -197,14 +197,16 @@ caliente, y el volumen `calrs-data`. El volumen incluye `secret.key`, sin el cua
 leer las contraseñas de calendario y SMTP guardadas.
 
 Una restauración vuelve a poner la instantánea en lugar de la base de datos y después configura
-de nuevo la instancia con su nombre de host, su remitente y sus hosts privados. Compruebe Let's
-Encrypt en Ajustes después de una restauración: la restauración no lo vuelve a transmitir.
+de nuevo la instancia con su nombre de host, su remitente y sus hosts privados. Una clonación
+copia los mismos ajustes y el volumen.
 
-Una clonación copia los ajustes, incluido Let's Encrypt, y el volumen. La clonación y la
-restauración no transmiten credenciales, y superan la comprobación del administrador porque las
-cuentas ya están. El único caso que se detiene es la restauración de una copia de seguridad
-hecha antes de que existiera ninguna cuenta. En ese caso, ejecute `configure-module` con
-`admin_email` y `admin_password`.
+Una restauración y una clonación desactivan Let's Encrypt, porque el DNS puede seguir apuntando
+al nodo antiguo. Vuelva a activarlo en Ajustes cuando el nombre de host apunte al nuevo.
+
+La clonación y la restauración no transmiten credenciales, y superan la comprobación del
+administrador porque las cuentas ya están. El único caso que se detiene es la restauración de
+una copia de seguridad hecha antes de que existiera ninguna cuenta. En ese caso, ejecute
+`configure-module` con `admin_email` y `admin_password`.
 
 ## Actualización
 
