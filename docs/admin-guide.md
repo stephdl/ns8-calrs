@@ -1,5 +1,7 @@
 # Admin guide
 
+**English** · [Français](fr/admin-guide.md) · [Español](es/admin-guide.md) · [Italiano](it/admin-guide.md) · [Deutsch](de/admin-guide.md)
+
 This guide is for the NS8 administrator who runs the module. The hosts and the guests have their
 own [user guide](user-guide.md). How the module works inside is in
 [architecture](architecture.md).
@@ -188,13 +190,14 @@ The volume carries `secret.key`, without which the stored calendar and SMTP pass
 read.
 
 A restore puts the snapshot back in place of the database, then configures the instance again
-with its host, sender and private hosts. Check Let's Encrypt in Settings after a restore: the
-restore does not pass it back.
+with its host, sender and private hosts. A clone copies the same settings and the volume.
 
-A clone copies the settings, Let's Encrypt included, and the volume. Clone and restore pass no
-credentials, and pass the administrator check because the accounts are already there. The one
-case that stops is the restore of a backup taken before any account existed. Then run
-`configure-module` with `admin_email` and `admin_password`.
+A restore and a clone turn Let's Encrypt off, because the DNS may still point to the old node.
+Turn it on again in Settings when the host name points to the new one.
+
+Clone and restore pass no credentials, and pass the administrator check because the accounts are
+already there. The one case that stops is the restore of a backup taken before any account
+existed. Then run `configure-module` with `admin_email` and `admin_password`.
 
 ## Upgrade
 

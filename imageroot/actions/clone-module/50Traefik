@@ -11,7 +11,8 @@ import os
 private_hosts = os.environ.get("CALRS_ALLOW_PRIVATE_HOSTS", "")
 
 configure_retval = agent.tasks.run(agent_id=os.environ['AGENT_ID'], action='configure-module', data={
-    "lets_encrypt": os.environ["TRAEFIK_LETS_ENCRYPT"] == "True",
+    # Off in a copy: the DNS may still point to the other node
+    "lets_encrypt": False,
     "host": os.environ["TRAEFIK_HOST"],
     "mail_from": os.environ.get("CALRS_MAIL_FROM", ""),
     "allow_private_hosts": private_hosts.split(",") if private_hosts else [],

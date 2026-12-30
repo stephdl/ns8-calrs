@@ -1,5 +1,7 @@
 # ns8-calrs
 
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
+
 [calrs](https://cal.rs/) packaged for [NethServer 8](https://github.com/NethServer/ns8-core).
 calrs is a self-hosted scheduling platform written in Rust. Publish your availability, share a
 booking link, and let people pick a slot. calrs reads your own calendars to know when you are
@@ -81,7 +83,8 @@ run-ns8-tests <NODE_ADDR> ghcr.io/stephdl/calrs:latest
 
 Add `RUN_UI_TESTS=true` in front to run the UI suite. It needs the Playwright image.
 
-## UI translation
+## Translations
 
-Translated with [Weblate](https://hosted.weblate.org/projects/ns8/).
-Edit only `ui/public/i18n/en/translation.json`, the other languages are managed by Weblate.
+The UI is translated in English, French, Italian, German, Spanish, Portuguese and Basque, in
+`ui/public/i18n/<lang>/translation.json`. This README and the pages of `docs/` are translated
+in French, Spanish, Italian and German, in `README.<lang>.md` and `docs/<lang>/`.
